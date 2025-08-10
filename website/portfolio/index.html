@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>K G NAVEEN — Portfolio</title>
+
+  <!-- Google font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- EmailJS (for contact form) -->
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav">
+    <div class="container nav-inner">
+      <div class="brand">K G NAVEEN</div>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#hero">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button id="navToggle" class="burger" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="hero" class="hero">
+    <div class="hero-inner container">
+      <div class="hero-left">
+        <h1 class="name neon">K G NAVEEN</h1>
+        <h2 class="role">
+          <span id="typewriter"></span>
+        </h2>
+        <p class="tagline">UI/UX Designer • Entrepreneur • Full Stack Enthusiast</p>
+        <div class="hero-ctas">
+          <a class="btn neon-btn" href="#projects">View My Work</a>
+          <a class="btn ghost" href="#contact">Contact Me</a>
+        </div>
+        <div class="social-small">
+          <a href="https://github.com/KGNAVEEN04" target="_blank" aria-label="GitHub">GH</a>
+          <a href="https://www.linkedin.com/in/kgnaveen/" target="_blank" aria-label="LinkedIn">IN</a>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="portrait-glow">
+          <img src="assets/profile.jpg" alt="Photo of K G NAVEEN" class="portrait">
+        </div>
+      </div>
+    </div>
+    <div class="hero-overlay"></div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="about container reveal">
+    <div class="about-grid">
+      <div class="about-card glass">
+        <h3>About Me</h3>
+        <p>I’m K G NAVEEN — UI/UX designer and entrepreneur. I’ve worked at Airosphere, participated in Smart India Hackathon & Unfold 24, and founded an IT service-based company. I focus on user-first interfaces & practical product solutions.</p>
+        <div class="skills">
+          <span class="skill">UI / UX</span>
+          <span class="skill">HTML/CSS/JS</span>
+          <span class="skill">React</span>
+          <span class="skill">Node.js</span>
+          <span class="skill">Product</span>
+        </div>
+      </div>
+
+      <div class="about-image">
+        <div class="glass-image">
+          <img src="assets/profile.jpg" alt="K G NAVEEN">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="projects container reveal">
+    <h2 class="section-title">Select Projects</h2>
+    <div class="projects-grid">
+      <!-- Project 1 -->
+      <article class="project" data-title="ERP Portal" data-desc="ERP system for institutions: academics, HRM & admin operations." data-img="assets/project1.jpg">
+        <div class="project-inner">
+          <div class="project-meta">
+            <h3>ERP Portal</h3>
+            <p>Institution ERP — admin, HR & student management.</p>
+          </div>
+          <div class="project-cta">
+            <button class="btn-outline view-btn">Details</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 2 -->
+      <article class="project" data-title="Wanderglow" data-desc="Wanderglow — UX case study for affordable travel for families." data-img="assets/project2.jpg">
+        <div class="project-inner">
+          <div class="project-meta">
+            <h3>Wanderglow (Case Study)</h3>
+            <p>Travel app for middle-class families, UX-focused.</p>
+          </div>
+          <div class="project-cta">
+            <button class="btn-outline view-btn">Details</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 3 -->
+      <article class="project" data-title="Telematics Solution" data-desc="Route optimization & live tracking for trucking operations." data-img="assets/project3.jpg">
+        <div class="project-inner">
+          <div class="project-meta">
+            <h3>Telematics Trucking</h3>
+            <p>Live tracking & route optimization system.</p>
+          </div>
+          <div class="project-cta">
+            <button class="btn-outline view-btn">Details</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- PROJECT MODAL -->
+  <div id="projectModal" class="modal" aria-hidden="true">
+    <div class="modal-content">
+      <button id="modalClose" class="modal-close" aria-label="Close modal">✕</button>
+      <div class="modal-body">
+        <div class="modal-media" id="modalImgWrap"></div>
+        <div class="modal-text">
+          <h3 id="modalTitle"></h3>
+          <p id="modalDesc"></p>
+          <div class="modal-links">
+            <a href="#" target="_blank" id="modalDemo" class="btn neon-btn">Live Demo</a>
+            <a href="#" target="_blank" id="modalCode" class="btn-outline">Source</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact container reveal">
+    <h2 class="section-title">Get In Touch</h2>
+    <div class="contact-grid">
+      <form id="contactForm" class="contact-form" aria-label="Contact form">
+        <input type="text" name="from_name" id="from_name" placeholder="Your name" required>
+        <input type="email" name="reply_to" id="reply_to" placeholder="Your email" required>
+        <textarea name="message" id="message" rows="6" placeholder="Your message" required></textarea>
+        <button type="submit" class="btn neon-btn">Send Message</button>
+      </form>
+
+      <div class="contact-info glass">
+        <h3>Contact</h3>
+        <p>Email: <a href="mailto:kgnaveen@example.com">kgnaveen@example.com</a></p>
+        <p>Location: India</p>
+        <div class="social">
+          <a href="https://github.com/KGNAVEEN04" target="_blank" aria-label="GitHub">GitHub</a>
+          <a href="https://www.linkedin.com/in/kgnaveen/" target="_blank" aria-label="LinkedIn">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="yr"></span> K G NAVEEN — Designed & built by me</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
